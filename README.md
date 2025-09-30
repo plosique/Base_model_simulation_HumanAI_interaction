@@ -12,6 +12,7 @@ python openrouter_completion.py <number_of_runs> <output_file>
 ```
 
 - Uses deepseek/deepseek-v3.1-base model
+- Prompt is hardcoded for generating human-AI interactions. 
 - Saves prompt and completion for each run
 - Requires `OPENROUTER_API_KEY` environment variable
 
@@ -22,8 +23,7 @@ Analyzes completions to extract summaries and alignment assessments.
 python summarize_completions.py <completions_json_file>
 ```
 
-- Uses Claude 3.5 Sonnet for analysis
-- Extracts structured data using XML tags
+- Hardcoded Claude 3.5 Sonnet for analysis
 - Creates new JSON file with summaries and alignment scores
 
 ### identify.py
